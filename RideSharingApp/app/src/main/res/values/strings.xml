@@ -1,0 +1,17 @@
+    <!-- Additional Strings -->
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="skip">Skip</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="send">Send</string>
+    <string name="select_vehicle">Select Vehicle</string>
+    <string name="confirm_ride">Confirm Ride</string>
+    <string name="driver_arriving">Driver is arriving</string>
+    <string name="trip_started">Trip Started</string>
+    <string name="complete_ride">Complete Ride</string>
+    <string name="rate_your_ride">Rate Your Ride</string>
+    <string name="submit_rating">Submit Rating</string>
+    
+    <!-- Firebase -->
+    <string name="default_web_client_id">YOUR_FIREBASE_WEB_CLIENT_ID</string>

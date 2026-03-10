@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    
+    <!-- Features -->
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:name=".RideSharingApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RideSharingApp"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="31">
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <!-- Google Maps Renderer (use LATEST for new rendering) -->
+        <meta-data
+            android:name="com.google.android.gms.maps.RENDERER"
+            android:value="LATEST" />
+
+        <!-- Firebase Messaging Service -->
+        <service
+            android:name=".service.FCMService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Location Tracking Service -->
+        <service
+            android:name=".service.LocationTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- Ride Tracking Service -->
+        <service
+            android:name=".service.RideTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- Activities -->
+        
+        <!-- Splash Screen -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.RideSharingApp.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Authentication -->
+        <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Main User Activity -->
+        <activity
+            android:name=".ui.user.UserMainActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+
+        <!-- Driver Main Activity -->
+        <activity
+            android:name=".ui.driver.DriverMainActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+
+        <!-- Ride Details -->
+        <activity
+            android:name=".ui.user.RideDetailsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.user.UserMainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Active Ride Activity -->
+        <activity
+            android:name=".ui.user.ActiveRideActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Driver Active Ride Activity -->
+        <activity
+            android:name=".ui.driver.DriverActiveRideActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".ui.profile.ProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.user.UserMainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Ride History -->
+        <activity
+            android:name=".ui.history.RideHistoryActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.user.UserMainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Payment Methods -->
+        <activity
+            android:name=".ui.payment.PaymentMethodsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Add Payment -->
+        <activity
+            android:name=".ui.payment.AddPaymentActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.payment.PaymentMethodsActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Wallet Activity -->
+        <activity
+            android:name=".ui.wallet.WalletActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Driver Registration -->
+        <activity
+            android:name=".ui.driver.registration.DriverRegistrationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Earnings Activity -->
+        <activity
+            android:name=".ui.driver.earnings.EarningsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.driver.DriverMainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Chat Activity -->
+        <activity
+            android:name=".ui.chat.ChatActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Emergency SOS Activity -->
+        <activity
+            android:name=".ui.emergency.EmergencySOSActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Saved Places Activity -->
+        <activity
+            android:name=".ui.places.SavedPlacesActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Search Location Activity -->
+        <activity
+            android:name=".ui.location.SearchLocationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize|stateVisible" />
+
+        <!-- Notifications Activity -->
+        <activity
+            android:name=".ui.notifications.NotificationsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.user.UserMainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Promo Codes Activity -->
+        <activity
+            android:name=".ui.promo.PromoCodesActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Help & Support Activity -->
+        <activity
+            android:name=".ui.support.HelpSupportActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.profile.ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- FileProvider for camera -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

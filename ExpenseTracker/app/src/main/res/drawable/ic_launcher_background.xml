@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base background -->
+    <path
+        android:fillColor="#F0F4F5"
+        android:pathData="M0,0h108v108h-108z"/>
+
+    <!-- Large center circle -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M54,10 A44,44 0,1,1 54,98 A44,44 0,1,1 54,10"/>
+
+    <!-- Orange curved path -->
+    <path
+        android:strokeWidth="10"
+        android:strokeColor="#FFB74D"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M25,75 Q30,50 50,30 Q70,20 85,25"/>
+
+    <!-- Green curved path -->
+    <path
+        android:strokeWidth="10"
+        android:strokeColor="#81C784"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M83,35 Q78,60 58,78 Q38,88 23,83"/>
+
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M20,20 A3,3 0,1,1 20,26 A3,3 0,1,1 20,20"/>
+
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M88,20 A2.5,2.5 0,1,1 88,25 A2.5,2.5 0,1,1 88,20"/>
+
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M88,88 A3,3 0,1,1 88,94 A3,3 0,1,1 88,88"/>
+
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M20,88 A2.5,2.5 0,1,1 20,93 A2.5,2.5 0,1,1 20,88"/>
+</vector>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvProfile"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="My Profile"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_myplaces"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/tvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Ride History"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_recent_history"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/tvWallet"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Wallet"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_upload"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/tvSettings"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Settings"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_preferences"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/tvHelp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Help & Support"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_help"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="8dp"
+        android:background="@color/text_secondary"
+        android:alpha="0.2" />
+
+    <TextView
+        android:id="@+id/tvLogout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Logout"
+        android:textSize="16sp"
+        android:textColor="@color/accent"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:drawableStart="@android:drawable/ic_menu_close_clear_cancel"
+        android:drawablePadding="16dp"
+        android:background="?attr/selectableItemBackground" />
+
+</LinearLayout>

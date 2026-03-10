@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0F0F1A</color>
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#3730A3</color>
+    <string name="app_name">FitTrack</string>
+    <string name="goal_reached">Daily Goal Reached!</string>
+    <string name="notif_channel_desc">Live step tracking notification</string>
+    <string name="notif_channel_name">FitTrack Tracking</string>
+    <string name="pause_tracking">Pause</string>
+    <string name="resume_tracking">Resume</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="sensor_unavailable">Step sensor not available. Using accelerometer fallback.</string>
+    <string name="start_tracking">Start Tracking</string>
+    <string name="stop_tracking">Stop</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_history">History</string>
+    <string name="tab_profile">Profile</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tracking_active">Tracking Active</string>
+    <string name="tracking_paused">Tracking Paused</string>
+    <style name="Theme.FitTrack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.FitTrack.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0F0F1A</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_footprint</item>
+        <item name="postSplashScreenTheme">@style/Theme.FitTrack</item>
+    </style>
+</resources>

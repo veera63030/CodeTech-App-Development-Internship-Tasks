@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="tracking_active">Tracking Active</string>
+    <string name="tracking_paused">Tracking Paused</string>
+    <string name="notif_channel_name">FitTrack Tracking</string>
+    <string name="notif_channel_desc">Live step tracking notification</string>
+    <string name="sensor_unavailable">Step sensor not available. Using accelerometer fallback.</string>
+    <string name="start_tracking">Start Tracking</string>
+    <string name="pause_tracking">Pause</string>
+    <string name="resume_tracking">Resume</string>
+    <string name="stop_tracking">Stop</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="goal_reached">Daily Goal Reached!</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_history">History</string>
+    <string name="tab_profile">Profile</string>
+</resources>

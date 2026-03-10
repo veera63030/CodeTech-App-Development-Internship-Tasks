@@ -1,0 +1,6 @@
+com.example.mediaplayerapp.test.app-androidTest-0 C:\CodeTech Internship\MediaPlayer\app\build\generated\res\resValues\androidTest\debug
+com.example.mediaplayerapp.test.app-mergeDebugAndroidTestResources-1 C:\CodeTech Internship\MediaPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.mediaplayerapp.test.app-mergeDebugAndroidTestResources-2 C:\CodeTech Internship\MediaPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.mediaplayerapp.test.app-merged_res-3 C:\CodeTech Internship\MediaPlayer\app\build\intermediates\merged_res\debugAndroidTest
+com.example.mediaplayerapp.test.app-jetified-annotation-experimental-1.4.0-4 C:\Users\reddy\OneDrive\Documents\CodeTech Internship\MediaPlayerApp\gradle\caches\8.9\transforms\8a7d365cba6cb37586c1eff4df980563\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.mediaplayerapp.test.app-jetified-core-1.5.0-5 C:\Users\reddy\OneDrive\Documents\CodeTech Internship\MediaPlayerApp\gradle\caches\8.9\transforms\ee5a8c06148ab4ca0acb264c6e013142\transformed\jetified-core-1.5.0\res

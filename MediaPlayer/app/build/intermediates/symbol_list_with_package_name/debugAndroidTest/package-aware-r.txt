@@ -1,0 +1,3 @@
+com.example.mediaplayerapp.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

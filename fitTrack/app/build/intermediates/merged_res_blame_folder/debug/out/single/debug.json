@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/drawable_ic_footprint.xml.flat",
+        "source": "com.fittrack.app-main-6:/drawable/ic_footprint.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/layout_widget_step_layout.xml.flat",
+        "source": "com.fittrack.app-main-6:/layout/widget_step_layout.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/xml_step_widget_info.xml.flat",
+        "source": "com.fittrack.app-main-6:/xml/step_widget_info.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.fittrack.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/drawable_ic_stop.xml.flat",
+        "source": "com.fittrack.app-main-6:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/drawable_ic_pause.xml.flat",
+        "source": "com.fittrack.app-main-6:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/xml_backup_rules.xml.flat",
+        "source": "com.fittrack.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fittrack.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.fittrack.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    }
+]
